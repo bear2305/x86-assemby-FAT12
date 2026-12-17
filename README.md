@@ -90,6 +90,10 @@ sudo mount FAT12.img ~/Desktop/fat12_mounting_folder
 
 ```
 
+<!--sudo mount -o uid=kali FAT12.img /home/kali/Desktop/temp -->
+
+
+
 
 ---
 
