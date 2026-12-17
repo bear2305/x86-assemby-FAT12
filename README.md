@@ -86,7 +86,7 @@ mkdir ~/Desktop/fat12_mounting_folder
 ```
 ## THEN
 ```bash
-sudo mount FAT12.img ~/Desktop/fat12_mounting_folder
+sudo mount -o uid=$(id -u),gid=$(id -g) FAT12.img ~/Desktop/fat12_mounting_folder
 
 ```
 
